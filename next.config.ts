@@ -1,17 +1,12 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
+  allowedDevOrigins: ["10.5.0.2"],
 };
 
-export default nextConfig;
+const withNextIntl = createNextIntlPlugin(
+  "./src/i18n/request.ts"
+);
+
+export default withNextIntl(nextConfig);

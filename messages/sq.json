@@ -1,0 +1,182 @@
+{
+  "Navigation": {
+    "home": "Kryefaqja",
+    "experiences": "Eksperiencat",
+    "about": "Rreth Nesh",
+    "gallery": "Galeria",
+    "contact": "Kontakti",
+    "book": "Rezervo Udhëtimin"
+  },
+  "Hero": {
+    "eyebrow": "KSAMIL · RIVIERA SHQIPTARE",
+    "titleFirst": "Zbuloni Shqipërinë",
+    "titleSecond": "Përtej Bregdetit.",
+    "description": "Ujëra kristal, brigje mahnitëse dhe aventura të paharrueshme. Zbuloni Rivierën Shqiptare nga një këndvështrim krejtësisht i ri.",
+    "explore": "Zbuloni Eksperiencat",
+    "book": "Rezervoni Aventurën",
+    "scroll": "Zbuloni Më Shumë"
+  },
+  "Introduction": {
+    "eyebrow": "NJË ARRATISJE NDRYSHE",
+    "titleFirst": "Bukuria e Shqipërisë",
+    "titleSecond": "zbulohet në det.",
+    "description": "Lërini pas plazhet e mbushura me njerëz dhe zbuloni një anë tjetër të Rivierës Shqiptare. Nga ujërat e kristalta deri te brigjet e qeta, çdo udhëtim ofron një këndvështrim të ri të këtij këndi të mrekullueshëm të Mesdheut.",
+    "descriptionSecond": "Relaksohuni, shijoni ajrin e detit dhe krijoni kujtime që do të mbeten me ju edhe pas përfundimit të verës.",
+    "cta": "Zbuloni Historinë Tonë",
+    "imageCaption": "Bukuria e Detit Jon",
+    "location": "Ksamil, Shqipëri"
+  },
+  "Experiences": {
+    "eyebrow": "AVENTURA JUAJ E RADHËS",
+    "title": "Krijuar për detin.",
+    "description": "Zbuloni mundësitë që ofron një ditë në Rivierën Shqiptare.",
+    "coastalTitle": "Aventura Bregdetare",
+    "coastalDescription": "Zbuloni brigje mahnitëse, gjire të kristalta dhe bukurinë e Detit Jon.",
+    "islandTitle": "Arratisje në Ishuj",
+    "islandDescription": "Përjetoni magjinë e Mesdheut nga një këndvështrim tjetër.",
+    "sunsetTitle": "Perëndimi i Diellit",
+    "sunsetDescription": "Imagjinoni fundin e ditës mes ujërave të qeta dhe ngjyrave të ngrohta të perëndimit.",
+    "learnMore": "Zbuloni Eksperiencën",
+    "allExperiences": "Zbuloni të Gjitha Eksperiencat"
+  },
+  "Booking": {
+    "eyebrow": "DETI JU PRET",
+    "titleFirst": "Vera juaj.",
+    "titleSecond": "Aventura juaj.",
+    "description": "Bëjeni kohën tuaj në Rivierën Shqiptare të paharrueshme. Na kontaktoni për të zbuluar udhëtimet e disponueshme dhe për të planifikuar aventurën tuaj.",
+    "cta": "Planifikoni Udhëtimin"
+  },
+  "Footer": {
+    "description": "Zbuloni Rivierën Shqiptare nga një këndvështrim tjetër. Ujëra të bukura, brigje të mrekullueshme dhe kujtime të paharrueshme.",
+    "explore": "Zbuloni",
+    "contact": "Na Kontaktoni",
+    "location": "Ksamil, Shqipëri",
+    "region": "Riviera Shqiptare",
+    "inquiry": "Informacione për Udhëtimet",
+    "rights": "Të gjitha të drejtat e rezervuara.",
+    "designedBy": "Dizajnuar nga"
+  },
+  "ExperiencesPage": {
+  "metaTitle": "Eksperienca me Varkë | Nardi Boat Tours",
+  "metaDescription": "Zbuloni bukurinë e Rivierës Shqiptare nga deti. Eksploroni ide për udhëtime me varkë dhe planifikoni eksperiencën tuaj në Ksamil.",
+  "eyebrow": "Zbuloni Detin Jon",
+  "title": "Eksperienca në Det",
+  "description": "Zbuloni Rivierën Shqiptare nga një këndvështrim tjetër, ku ju presin ujëra të kaltra, brigje mahnitëse dhe momente të paharrueshme.",
+  "sectionEyebrow": "Gjeni aventurën tuaj",
+  "sectionTitle": "Çdo udhëtim ka historinë e vet.",
+  "sectionDescription": "Nga eksplorimi i bregdetit deri te shijimi i ngjyrave të qeta të perëndimit, gjeni frymëzim për aventurën tuaj të radhës në Detin Jon.",
+  "inquire": "Pyetni për këtë eksperiencë",
+  "coastal": {
+    "category": "Zbulimi i Bregdetit",
+    "title": "Përtej Bregut",
+    "description": "Zbuloni bukurinë natyrore të Rivierës Shqiptare nga deti. Imagjinoni brigje mahnitëse, gjire të fshehura dhe ujëra kristal, larg turmave dhe plazheve të zakonshme.",
+    "highlight1": "Bregdet piktoresk",
+    "highlight2": "Ujëra të kaltra",
+    "highlight3": "Gjire të izoluara",
+    "highlight4": "Mundësi për fotografi"
+  },
+  "islands": {
+    "category": "Eksplorimi i Ishujve",
+    "title": "Arratisje drejt Ishujve",
+    "description": "Përjetoni peizazhet magjepsëse të ishujve që e bëjnë Ksamilin kaq të veçantë. Të rrethuar nga ujërat e kaltra dhe peizazhet mesdhetare, ishujt ofrojnë një mjedis të mrekullueshëm për një aventurë në det.",
+    "highlight1": "Peizazhe ishujsh",
+    "highlight2": "Peizazhe mesdhetare",
+    "highlight3": "Ujëra kristal",
+    "highlight4": "Bukuri natyrore"
+  },
+  "sunset": {
+    "category": "Ora e Artë",
+    "title": "Kur Deti Merr Ngjyrë Ari",
+    "description": "Ka diçka të jashtëzakonshme në soditjen e diellit që perëndon përtej Detit Jon. Zbuloni anën më të qetë të Rivierës, ndërsa ngjyrat e ngrohta të mbrëmjes transformojnë bregdetin.",
+    "highlight1": "Pamje të perëndimit",
+    "highlight2": "Atmosferë e qetë",
+    "highlight3": "Pamje panoramike",
+    "highlight4": "Momente të paharrueshme"
+  }
+},
+"PrivateExperience": {
+  "eyebrow": "Krijoni eksperiencën tuaj",
+  "title": "Ëndërroni diçka ndryshe?",
+  "description": "Pavarësisht nëse po planifikoni një arratisje romantike, një aventurë familjare apo një rast të veçantë me miqtë, na kontaktoni për të diskutuar mundësitë për kohën tuaj në det.",
+  "cta": "Le të Flasim"
+},
+
+"ContactPage": {
+  "eyebrow": "Aventura juaj fillon këtu",
+  "title": "Na Kontaktoni",
+  "description": "Keni një pyetje apo po ëndërroni për aventurën tuaj të radhës në Detin Jon? Do të na vinte mirë të dëgjonim nga ju.",
+  "contactEyebrow": "Jemi këtu për t'ju ndihmuar",
+  "contactTitle": "Le të planifikojmë diçka të paharrueshme.",
+  "contactDescription": "Na tregoni për planet tuaja, datat e preferuara dhe eksperiencën që kërkoni. Së bashku mund të diskutojmë mundësitë për kohën tuaj në det.",
+  "whatsappDescription": "Bisedoni drejtpërdrejt me ne",
+  "locationEyebrow": "Na gjeni në",
+  "locationName": "Ksamil, Shqipëri",
+  "locationDescription": "Në bregdetin e bukur jugor të Shqipërisë, pranë ujërave të kaltra të Detit Jon.",
+  "planning": {
+    "title": "Planifikimi i udhëtimit",
+    "description": "Na tregoni datën e preferuar, numrin e personave dhe interesat tuaja kur na kontaktoni."
+  },
+  "availability": {
+    "title": "Disponueshmëria dhe rezervimet",
+    "description": "Na kontaktoni drejtpërdrejt për të konfirmuar disponueshmërinë, çmimet dhe detajet e udhëtimit."
+  },
+  "form": {
+    "title": "Planifikoni aventurën tuaj",
+    "description": "Na tregoni pak për udhëtimin tuaj ideal me varkë dhe filloni një bisedë me ne drejtpërdrejt në WhatsApp.",
+    "name": "Emri dhe mbiemri",
+    "namePlaceholder": "Emri juaj",
+    "experience": "Eksperienca e preferuar",
+    "selectExperience": "Zgjidhni një eksperiencë",
+    "coastal": "Zbulimi i Bregdetit",
+    "islands": "Eksplorimi i Ishujve",
+    "sunset": "Eksperiencë në Perëndim të Diellit",
+    "private": "Kërkesë për Udhëtim Privat",
+    "notSure": "Nuk kam vendosur ende",
+    "date": "Data e preferuar",
+    "guests": "Numri i personave",
+    "guestsPlaceholder": "p.sh. 4",
+    "message": "Informacione shtesë",
+    "messagePlaceholder": "Na tregoni për planet, pyetjet ose kërkesat tuaja të veçanta...",
+    "bookingNote": "Dërgimi i një kërkese nuk konfirmon rezervimin. Disponueshmëria, çmimet dhe detajet e udhëtimit duhet të konfirmohen drejtpërdrejt.",
+    "submit": "Vazhdoni në WhatsApp",
+    "whatsappNote": "Informacioni juaj do të përgatitet si një mesazh në WhatsApp, të cilin mund ta kontrolloni dhe ta dërgoni."
+  },
+  "whatsappMessage": {
+    "greeting": "Përshëndetje Nardi Boat Tours! Jam i interesuar për një udhëtim me varkë.",
+    "name": "Emri",
+    "experience": "Eksperienca e preferuar",
+    "date": "Data e preferuar",
+    "guests": "Numri i personave",
+    "message": "Informacione shtesë",
+    "notSpecified": "Nuk është specifikuar",
+    "noMessage": "Nuk ka informacione shtesë.",
+    "closing": "A mund të më jepni më shumë informacion për disponueshmërinë dhe çmimet? Faleminderit!"
+  },
+  "faq": {
+    "eyebrow": "Informacione të dobishme",
+    "title": "Pyetje të shpeshta.",
+    "description": "Disa informacione të dobishme përpara se të planifikoni kohën tuaj në det.",
+    "cta": "Keni një pyetje tjetër? Na kontaktoni",
+    "booking": {
+      "question": "Si mund të rezervoj një udhëtim me varkë?",
+      "answer": "Plotësoni formularin ose na kontaktoni drejtpërdrejt në WhatsApp me datën e preferuar dhe numrin e personave. Disponueshmëria, çmimet dhe detajet e rezervimit duhet të konfirmohen."
+    },
+    "weather": {
+      "question": "Çfarë ndodh nëse moti është i keq?",
+      "answer": "Udhëtimet me varkë varen nga kushtet e përshtatshme të motit dhe detit. Na kontaktoni për informacion rreth ndryshimeve për shkak të motit dhe kushteve të rezervimit."
+    },
+    "private": {
+      "question": "A mund të organizoj një eksperiencë private?",
+      "answer": "Na kontaktoni me numrin e personave, datën e preferuar dhe çdo kërkesë të veçantë për të diskutuar mundësitë e udhëtimeve private."
+    },
+    "bring": {
+      "question": "Çfarë duhet të marr me vete?",
+      "answer": "Rekomandojmë krem mbrojtës nga dielli, syze dielli, ujë të pijshëm, një peshqir dhe veshje të rehatshme. Na pyesni për çdo kërkesë shtesë për udhëtimin tuaj."
+    },
+    "meeting": {
+      "question": "Ku takohemi përpara udhëtimit?",
+      "answer": "Nardi Boat Tours ndodhet në Ksamil, Shqipëri. Ju lutemi konfirmoni vendin e saktë të takimit dhe udhëzimet e mbërritjes gjatë organizimit të rezervimit."
+    }
+  }
+}
+}

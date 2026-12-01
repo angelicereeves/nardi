@@ -1,0 +1,181 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "experiences": "Experiences",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "book": "Book Your Trip"
+  },
+  "Hero": {
+    "eyebrow": "KSAMIL · ALBANIAN RIVIERA",
+    "titleFirst": "Discover Albania",
+    "titleSecond": "Beyond the Shore.",
+    "description": "Crystal-clear waters, breathtaking coastlines, and unforgettable adventures. Experience the Albanian Riviera from a whole new perspective.",
+    "explore": "Explore Experiences",
+    "book": "Book Your Adventure",
+    "scroll": "Discover More"
+  },
+  "Introduction": {
+    "eyebrow": "A DIFFERENT KIND OF ESCAPE",
+    "titleFirst": "The best of Albania",
+    "titleSecond": "is found at sea.",
+    "description": "Leave the crowded beaches behind and discover a different side of the Albanian Riviera. From shimmering turquoise waters to secluded stretches of coastline, every journey offers a new perspective on this extraordinary corner of the Mediterranean.",
+    "descriptionSecond": "Slow down, breathe in the sea air, and make memories that stay with you long after summer ends.",
+    "cta": "Discover Our Story",
+    "imageCaption": "The beauty of the Ionian Sea",
+    "location": "Ksamil, Albania"
+  },
+  "Experiences": {
+    "eyebrow": "YOUR NEXT ADVENTURE",
+    "title": "Made for the sea.",
+    "description": "Discover the possibilities of a day on the Albanian Riviera.",
+    "coastalTitle": "Coastal Adventures",
+    "coastalDescription": "Discover dramatic coastlines, turquoise bays and the beauty of the Ionian Sea.",
+    "islandTitle": "Island Escapes",
+    "islandDescription": "Experience the magic of the Mediterranean from a different perspective.",
+    "sunsetTitle": "Golden Hour",
+    "sunsetDescription": "Imagine ending your day surrounded by calm waters and the warm glow of the setting sun.",
+    "learnMore": "Explore Experience",
+    "allExperiences": "Discover All Experiences"
+  },
+  "Booking": {
+    "eyebrow": "THE SEA IS CALLING",
+    "titleFirst": "Your summer.",
+    "titleSecond": "Your adventure.",
+    "description": "Make your time on the Albanian Riviera unforgettable. Get in touch to discover available trips and plan your next adventure.",
+    "cta": "Plan Your Trip"
+  },
+  "Footer": {
+    "description": "Discover the Albanian Riviera from a different perspective. Beautiful waters, extraordinary coastlines and unforgettable memories.",
+    "explore": "Explore",
+    "contact": "Get in Touch",
+    "location": "Ksamil, Albania",
+    "region": "Albanian Riviera",
+    "inquiry": "Trip Inquiries",
+    "rights": "All rights reserved.",
+    "designedBy": "Designed by"
+  },
+  "ExperiencesPage": {
+  "metaTitle": "Boat Experiences | Nardi Boat Tours",
+  "metaDescription": "Discover the beauty of the Albanian Riviera from the sea. Explore boat trip ideas and plan your experience in Ksamil.",
+  "eyebrow": "Discover the Ionian Sea",
+  "title": "Experiences on the Water",
+  "description": "Discover a different perspective of the Albanian Riviera, where turquoise waters, beautiful coastlines and unforgettable moments await.",
+  "sectionEyebrow": "Find your adventure",
+  "sectionTitle": "Every journey tells a story.",
+  "sectionDescription": "From discovering the coastline to enjoying the peaceful colours of sunset, find inspiration for your next adventure on the Ionian Sea.",
+  "inquire": "Inquire About This Experience",
+  "coastal": {
+    "category": "Coastal Discovery",
+    "title": "Beyond the Shoreline",
+    "description": "Discover the natural beauty of the Albanian Riviera from the water. Imagine dramatic coastlines, secluded bays and crystal-clear waters, far from the crowds and familiar beaches.",
+    "highlight1": "Scenic coastline",
+    "highlight2": "Turquoise waters",
+    "highlight3": "Secluded bays",
+    "highlight4": "Photography opportunities"
+  },
+  "islands": {
+    "category": "Island Exploration",
+    "title": "Escape to the Islands",
+    "description": "Experience the enchanting island scenery that makes Ksamil so special. Surrounded by brilliant blue water and Mediterranean landscapes, the islands offer a beautiful setting for an adventure at sea.",
+    "highlight1": "Island scenery",
+    "highlight2": "Mediterranean landscapes",
+    "highlight3": "Crystal-clear water",
+    "highlight4": "Natural beauty"
+  },
+  "sunset": {
+    "category": "Golden Hour",
+    "title": "When the Sea Turns Gold",
+    "description": "There is something extraordinary about watching the sun disappear beyond the Ionian Sea. Discover the quieter side of the Riviera as warm evening colours transform the coastline.",
+    "highlight1": "Golden-hour views",
+    "highlight2": "Peaceful atmosphere",
+    "highlight3": "Panoramic scenery",
+    "highlight4": "Memorable moments"
+  }
+},
+"PrivateExperience": {
+  "eyebrow": "Make it your own",
+  "title": "Dreaming of something different?",
+  "description": "Whether you are planning a romantic escape, a family adventure or a special occasion with friends, get in touch to discuss the possibilities for your time on the water.",
+  "cta": "Let's Talk"
+},
+"ContactPage": {
+  "eyebrow": "Your adventure starts here",
+  "title": "Let's Get in Touch",
+  "description": "Have a question or dreaming of your next adventure on the Ionian Sea? We'd love to hear from you.",
+  "contactEyebrow": "We're here to help",
+  "contactTitle": "Let's plan something unforgettable.",
+  "contactDescription": "Tell us about your plans, your preferred dates and the experience you're looking for. Together, we can explore the possibilities for your time on the water.",
+  "whatsappDescription": "Chat with us directly",
+  "locationEyebrow": "Find us in",
+  "locationName": "Ksamil, Albania",
+  "locationDescription": "On the beautiful southern coast of Albania, overlooking the turquoise waters of the Ionian Sea.",
+  "planning": {
+    "title": "Planning your trip",
+    "description": "Let us know your preferred date, group size and interests when getting in touch."
+  },
+  "availability": {
+    "title": "Availability and reservations",
+    "description": "Contact us directly to confirm availability, pricing and trip details."
+  },
+  "form": {
+    "title": "Plan your adventure",
+    "description": "Tell us a little about your ideal boat trip and start a conversation with us directly on WhatsApp.",
+    "name": "Full name",
+    "namePlaceholder": "Your name",
+    "experience": "Preferred experience",
+    "selectExperience": "Select an experience",
+    "coastal": "Coastal Discovery",
+    "islands": "Island Exploration",
+    "sunset": "Sunset Experience",
+    "private": "Private Inquiry",
+    "notSure": "I'm not sure yet",
+    "date": "Preferred date",
+    "guests": "Number of guests",
+    "guestsPlaceholder": "e.g. 4",
+    "message": "Additional information",
+    "messagePlaceholder": "Tell us about your plans, questions or special requests...",
+    "bookingNote": "Submitting an inquiry does not confirm a reservation. Availability, pricing and trip details must be confirmed directly.",
+    "submit": "Continue to WhatsApp",
+    "whatsappNote": "Your information will be prepared as a WhatsApp message for you to review and send."
+  },
+  "whatsappMessage": {
+    "greeting": "Hello Nardi Boat Tours! I'm interested in arranging a boat trip.",
+    "name": "Name",
+    "experience": "Preferred experience",
+    "date": "Preferred date",
+    "guests": "Number of guests",
+    "message": "Additional information",
+    "notSpecified": "Not specified",
+    "noMessage": "No additional information.",
+    "closing": "Could you please provide more information about availability and pricing? Thank you!"
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Frequently asked questions.",
+    "description": "A few helpful things to know before planning your time on the water.",
+    "cta": "Have another question? Contact us",
+    "booking": {
+      "question": "How do I book a boat trip?",
+      "answer": "Complete the inquiry form or contact us directly through WhatsApp with your preferred date and group size. Availability, pricing and reservation details will need to be confirmed."
+    },
+    "weather": {
+      "question": "What happens if the weather is bad?",
+      "answer": "Boat trips depend on suitable weather and sea conditions. Contact us for information about weather-related changes and applicable booking policies."
+    },
+    "private": {
+      "question": "Can I arrange a private experience?",
+      "answer": "Get in touch with your group size, preferred date and any special requests to discuss available private trip options."
+    },
+    "bring": {
+      "question": "What should I bring with me?",
+      "answer": "We recommend sunscreen, sunglasses, drinking water, a towel and comfortable clothing. Ask us about any additional requirements for your specific trip."
+    },
+    "meeting": {
+      "question": "Where do we meet before the trip?",
+      "answer": "Nardi Boat Tours is based in Ksamil, Albania. Please confirm the exact meeting location and arrival instructions when arranging your booking."
+    }
+  }
+}
+}
